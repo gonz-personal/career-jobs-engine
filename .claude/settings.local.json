@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(node -e \"const p = require\\('pdf-parse'\\); console.log\\(Object.keys\\(p\\).slice\\(0,5\\)\\)\")",
+      "Bash(node -e \"const p = require\\('pdf-parse'\\); console.log\\(typeof p.pdf, typeof p.PDFParser\\)\")",
+      "Bash(node -e \"const p = require\\('pdf-parse'\\); const fns = Object.keys\\(p\\).filter\\(k => typeof p[k] === 'function'\\); console.log\\(fns.slice\\(0,10\\)\\)\")",
+      "Bash(curl -s \"http://localhost:3001/api/jobs?portal=linkedin&limit=200\")",
+      "Bash(python3 -c ' *)",
+      "Bash(npx tsx *)",
+      "Bash(cat > *)",
+      "Bash(curl -s \"http://localhost:3000/api/jobs/refresh\" -X POST -H \"Content-Type: application/json\" -d '{}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -sv \"https://api.adzuna.com/v1/api/jobs/mx/search/1?app_id=7ebffb3a&app_key=9a42e046bb3e4008ad406e3d17e4db87&results_per_page=20&what=Frontend+Developer+Senior&where=Mexico&page=1\")",
+      "Bash(curl -s -o /tmp/adzuna_resp.txt -w \"%{http_code}\" \"https://api.adzuna.com/v1/api/jobs/mx/search/1?app_id=7ebffb3a&app_key=9a42e046bb3e4008ad406e3d17e4db87&results_per_page=20&what=Frontend+Developer+Senior&where=Mexico&page=1\")",
+      "Bash(curl -s \"http://localhost:3000/api/jobs?limit=50\")",
+      "Bash(curl -s \"http://localhost:3000/api/jobs?limit=20\")"
+    ]
+  }
+}
